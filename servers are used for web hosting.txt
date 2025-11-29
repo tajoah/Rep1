@@ -1,0 +1,8 @@
+servers are used for web hosting 
+web servers are used to deliver web pages 
+it's the intermediate interphase between the hard wear and the user 
+how can we creat and install roles 
+
+ client server architecture 
+ to 
+craet a windows 
